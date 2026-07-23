@@ -42,3 +42,21 @@ img {
     max-width: 100%;
     height: auto;
 }
+
+nav a {
+    color: #2c3e50;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+#about {
+    background-color: #f4f6f8;
+    padding: 30px;
+    border-radius: 8px;
+    border-left: 4px solid #2c3e50;
+}
