@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width", initial-scale="1.0>"
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>
         Julian Maranan | Portfolio
     </title>
@@ -22,36 +22,23 @@
     <section id="projects">
         <h2>Projects</h2>
 
-        <h3>Supplier KPI Reports</h3>
+        <div class="project-card">
+            <h3>Supplier KPI Reports</h3>
+            <p>Automated reporting pipeline that eliminated manual Excel work using R, Power BI, and DAX Studio</p>
+            <a href="kpi-reports.html">Read more →</a>
+        </div>
 
-        <ul>
-            <li>Facilities Management relied on manual Excel reporting to track supplier performance — slow and error-prone. I built an automated pipeline that eliminated this manual work entirely.</li>
-            <li>The challenge: Power BI's semantic model only supports read access, so a workspace dashboard couldn't be published directly from it. I solved this by extracting tables via DAX Studio from the live semantic model, then feeding them into an R/Quarto pipeline that auto-generates supplier reports.</li>
-            <li><strong>Tools:</strong> R, Power BI, DAX Studio, Quarto</li>
-        </ul>
+        <div class="project-card">
+            <h3>Asset Database Integrity Script</h3>
+            <p>String similarity scoring tool that flags room naming mismatches across two databases.</p>
+            <a href="asset-database.html">Read more →</a>
+        </div>
 
-        <img src="images/dashboard_example.jpg" alt="Example dashboard showing supplier KPIs">
-
-        <h3>Asset Database Integrity Script</h3>
-
-        <ul>
-            <li>The asset database and space planning database used inconsistent room naming conventions, requiring manual cross-checking that was slow and error-prone. I wrote an R script using string similarity scoring to automatically flag mismatches between the two systems.</li>
-            <li>Result: Significantly reduced manual reconciliation work and improved data accuracy and recency across both systems.</li>
-            <li><strong>Tools:</strong> R, string similarity matching</li>
-        </ul>
-
-        <img src="images/similarity_sample.png" alt="Example result from string similarity scoring">
-
-        <h3>BMS Scheduling and Controls Optimisation</h3>
-            
-        <ul>
-            <li>Identified and implemented energy-saving opportunities across building management systems, including reducing AHU fan speeds via pressure setpoint adjustments and disabling unnecessary plant schedules during weekends and public holidays.</li>
-            <li>Result: Saved 10,000 NZD in annual power bill savings (fan speed reduction); Almost 10% reduction in Campus wide plant run time.</li>
-            <li><strong>Tools:</strong> BMS software, IPMVP-aligned M&V methodology</li>
-        </ul>
-
-        <img src="images/energy_savings.jpg" alt="Energy savings image">
-
+        <div class="project-card">
+            <h3>BMS Scheduling & Controls Optimisation</h3>
+            <p>Energy-saving BMS adjustments delivering $10,000 NZD annual savings.</p>
+            <a href="bms-optimisation.html">Read more →</a>
+        </div>
 
     </section>
 

@@ -81,3 +81,12 @@ nav a:hover {
         margin: 10px 0;
     }
 }
+
+.project-image {
+    max-width: 500px;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+}

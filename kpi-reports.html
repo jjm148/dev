@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width initial-scale=1.0">
+    <title>
+        Julian Maranan | Portfolio
+    </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a href="education.html">Education</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <section id="projects">
+        <h2>Supplier KPI Reports</h2>
+
+        <ul>
+            <li>Facilities Management relied on manual Excel reporting to track supplier performance — slow and error-prone. I built an automated pipeline that eliminated this manual work entirely.</li>
+            <li>The challenge: Power BI's semantic model only supports read access, so a workspace dashboard couldn't be published directly from it. I solved this by extracting tables via DAX Studio from the live semantic model, then feeding them into an R/Quarto pipeline that auto-generates supplier reports.</li>
+            <li><strong>Tools:</strong> R, Power BI, DAX Studio, Quarto</li>
+        </ul>
+
+        <img src="images/dashboard_example.jpg" alt="Example dashboard showing supplier KPIs" class="project-image">
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Julian Maranan</p>
+    </footer>
+</body>
